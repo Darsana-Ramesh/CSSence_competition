@@ -1,0 +1,144 @@
+body {
+    background-image: url('bg4.avif');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+    width: 100%;
+    position: absolute;
+    top: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.form {
+    background: rgba(234, 195, 195, 0.1);
+    backdrop-filter: blur(11px);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    width: 700px;
+    margin-top: 80px;
+    margin-left: 260px;
+}
+
+.data {
+    padding-left: 40px;
+}
+
+.sport {
+    padding-left: 40px;
+}
+
+.data_sp {
+    display: flex;
+    justify-content: space-between;
+}
+
+label {
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="mail"],
+input[type="number"],
+input[type="radio"],input[type="checkbox"]{
+    width: calc(50% - 10px);
+    padding: 10px;
+    margin: 5px 5px 5px 10px;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 3px solid white;
+    background: none;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="mail"]:focus,
+input[type="number"]:focus {
+    border: none;
+    box-shadow: 0 0 10px #66a6ff, 0 0 20px #66a6ff, 0 0 30px #66a6ff;
+}
+
+.gen {
+    display: flex;
+    padding-left:5px;
+}
+
+.gender-group {
+    display: flex;
+    justify-content: space-between;
+    margin: 4px;
+    padding: 10px;
+    padding-left: 30px;
+}
+
+.events-group {
+    display: block;
+    
+    margin: 0px ;
+}
+
+button {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    margin-left: 50px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    background: linear-gradient(135deg, #010e3d 0%, #519aff 100%);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+button::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.523);
+    transition: all 0.3s ease;
+    transform: rotate(45deg);
+}
+
+button:hover::before {
+    top: -30%;
+    left: -30%;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #519aff 0%, #010e3d 100%);
+    border: none;
+    /* box-shadow:  0 0 10px #ffffffbe,0 0 20px #32f1f1, 0 0 30px #000000c3; */
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 15px;
+    text-align: center;
+
+}
